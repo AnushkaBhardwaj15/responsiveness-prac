@@ -1,0 +1,81 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+}
+
+nav{
+    display: flex;                               /*flexbox used*/
+    justify-content: space-between;             /*only one time and flexbox used*/ 
+    align-items: center;
+    padding: 20px;
+    color: white;
+    background-color: black;
+    /* align-items: center; */
+}
+
+.nav-links{
+    display: flex;   /*flexbox*/
+    gap: 20px;      /*flexbox*/
+}
+.nav-links a{
+    color: white;
+    text-decoration: none;
+}
+
+.hamburger{           /*first just use this to check menu then use media*/
+    display: none;
+    font-size: 24px;
+    cursor: pointer;
+    color: white;
+}
+
+/*hero*/
+
+.hero{
+    display: flex;                        /*myself*/
+    gap: 20px;
+    flex-wrap: wrap;                       /*cards responsive*/
+    justify-content: center;
+}
+
+.hero-content{
+    border: 2px solid black;
+    padding: 30px;
+    width: 300px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.hero-content{
+    transform: translateY(-5px);                 /*hover effect*/
+}
+
+.hero-content:hover{
+    transition: 0.3s;                            /*transition*/
+}
+
+.hero-img img{
+    display: flex;
+    max-width: 100%;
+    flex-direction: column;
+    height: auto;
+}
+
+
+/*responsive part-imp*/
+
+@media(max-width:768px){
+    .nav-links{
+        display: none;
+    }
+    .hamburger{
+        display: block;
+    }
+    .hero{
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        
+    }
+}
